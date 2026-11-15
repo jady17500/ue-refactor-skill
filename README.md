@@ -4,17 +4,19 @@ A Claude Code plugin that sets up a refactor workflow in any Unreal Engine proje
 
 ## Install
 
-Run in a terminal, with the path to this folder:
+Run in a terminal. The repository is private, so this needs git access to it:
 
 ```bash
-claude plugin marketplace add <path-to>/ue-refactor-marketplace
+claude plugin marketplace add jady17500/ue-refactor-skill
 ```
 
 ```bash
 claude plugin install ue-refactor@ue-refactor-marketplace
 ```
 
-To try it without installing: `claude --plugin-dir <path-to>/ue-refactor-marketplace/plugins/ue-refactor`.
+From a local clone, give the path to the clone instead: `claude plugin marketplace add <path-to>/ue-refactor-skill`.
+
+To try it without installing: `claude --plugin-dir <path-to>/ue-refactor-skill/plugins/ue-refactor`.
 
 ## Use
 
