@@ -1,0 +1,14 @@
+{
+  "name": "ue-refactor-marketplace",
+  "description": "Refactor workflow for Unreal Engine projects",
+  "owner": {
+    "name": "jady17500"
+  },
+  "plugins": [
+    {
+      "name": "ue-refactor",
+      "source": "./plugins/ue-refactor",
+      "description": "Sets up a planner / auditor / worker refactor workflow in any Unreal Engine project"
+    }
+  ]
+}

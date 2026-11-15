@@ -1,0 +1,10 @@
+{
+  "name": "ue-refactor",
+  "displayName": "Unreal Refactor",
+  "version": "0.1.0",
+  "description": "Sets up a planner / auditor / worker refactor workflow in any Unreal Engine project: version-control scan, project interview, configured CLAUDE.md and three agents.",
+  "author": {
+    "name": "jady17500"
+  },
+  "keywords": ["unreal-engine", "blueprints", "refactor", "agents"]
+}
