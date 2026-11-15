@@ -1,6 +1,6 @@
-# ue-refactor
+# ue-refactor-skill
 
-A Claude Code plugin that sets up a refactor workflow in any Unreal Engine project. The main session plans and dispatches; three subagents audit, edit and document.
+Holds `ue-refactor`, a Claude Code plugin that sets up a refactor workflow in any Unreal Engine project. The main session plans and dispatches; three subagents audit, edit and document.
 
 ## Install
 
@@ -11,7 +11,7 @@ claude plugin marketplace add jady17500/ue-refactor-skill
 ```
 
 ```bash
-claude plugin install ue-refactor@ue-refactor-marketplace
+claude plugin install ue-refactor@ue-refactor-skill
 ```
 
 From a local clone, give the path to the clone instead: `claude plugin marketplace add <path-to>/ue-refactor-skill`.
