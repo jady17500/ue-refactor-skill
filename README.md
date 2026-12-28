@@ -4,7 +4,7 @@ Holds `ue-refactor`, a Claude Code plugin that sets up a refactor workflow in an
 
 ## Install
 
-Run in a terminal. The repository is private, so this needs git access to it:
+Run in a terminal.
 
 ```bash
 claude plugin marketplace add jady17500/ue-refactor-skill
